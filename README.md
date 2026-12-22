@@ -30,3 +30,26 @@ index.html    完整静态页面
 ## 说明
 
 原项目中的 PHP 版下载站、PHP 统计后端、EdgeOne 统计后端是独立仓库，不在本项目内。
+
+## English
+
+### Overview
+A pure static download page for AIDE+. The browser fetches the latest GitHub Release API / jsDelivr data directly. No PHP or database is required.
+
+### Usage
+1. Deploy `index.html` to EdgeOne Pages, Nginx, Apache, or GitHub Pages.
+2. Open the root URL of the site.
+3. The page automatically shows the latest main, beta, and coexist APK builds, proxy speed results, and SHA256 values.
+4. The download button opens a domain confirmation page before redirecting to the selected mirror.
+
+## 日本語
+
+### 概要
+AIDE+ の純粋な静的ダウンロードページです。ブラウザから GitHub Releases API または jsDelivr を直接取得するため、PHP やデータベースは不要です。
+
+### 使い方
+1. `index.html` を EdgeOne Pages、Nginx、Apache、または GitHub Pages に配置します。
+2. サイトのルート URL を開きます。
+3. 最新の本体・テスト版・共存版 APK、回線速度、SHA256 が自動的に表示されます。
+4. ダウンロードボタンは、リダイレクト前に接続先ドメインの確認画面を表示します。
+
